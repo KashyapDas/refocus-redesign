@@ -1,0 +1,93 @@
+@font-face {
+    font-family: dramaBold;
+    src: url(../fonts/Melodrama-Bold.otf);
+}
+.dramaBold{
+    font-family: dramaBold;
+}
+
+
+@font-face {
+    font-family: dramaMedium;
+    src: url(../fonts/Melodrama-Medium.otf);
+}
+.dramaMedium{
+    font-family: dramaMedium;
+}
+
+
+@font-face {
+    font-family: dramaRegular;
+    src: url(../fonts/Melodrama-Regular.otf);
+}
+.dramaRegular{
+    font-family: dramaRegular;
+}
+
+
+@font-face {
+    font-family: dramaSemiBold;
+    src: url(../fonts/Melodrama-Semibold.otf);
+}
+.dramaSemiBold{
+    font-family: dramaSemiBold;
+}
+
+
+@font-face {
+    font-family: satoshiBlack;
+    src: url(../fonts/Satoshi-Black.otf);
+}
+.satoshiBlack{
+    font-family: satoshiBlack;
+}
+
+
+@font-face {
+    font-family: satoshiBold;
+    src: url(../fonts/Satoshi-Bold.otf);
+}
+.satoshiBold{
+    font-family: satoshiBold;
+}
+
+
+@font-face {
+    font-family: satoshiMedium;
+    src: url(../fonts/Satoshi-Medium.otf);
+}
+.satoshiMedium{
+    font-family: satoshiMedium;
+}
+
+
+@font-face {
+    font-family: satoshiRegular;
+    src: url(../fonts/Satoshi-Regular.otf);
+}
+.satoshiRegular{
+    font-family: satoshiRegular;
+}
+
+@font-face {
+    font-family: starDom;
+    src: url(../fonts/Stardom-Regular.ttf);
+}
+
+@font-face {
+    font-family: Dancing1;
+    src: url(../fonts/DancingScript-Regular.otf);
+}
+
+.dancing1{
+    font-family: Dancing1;
+}
+
+@font-face {
+    font-family: Dancing2;
+    src: url(../fonts/DancingScript-Bold.otf);
+}
+
+.dancing2{
+    font-family: Dancing2;
+}
